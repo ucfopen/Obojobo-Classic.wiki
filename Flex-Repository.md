@@ -146,11 +146,17 @@ This page is set to document the Flex repository interface. Since Flash will be 
 
 ![Screen Shot 2020-10-14 at 9 56 30 AM](https://user-images.githubusercontent.com/73479/96008895-06b83a80-0e0e-11eb-96f8-38e9524500a7.png)
 
-# Rocket duck
+# Misc
+
+## Object recovery
+
+![Screen Shot 2020-10-14 at 11 22 37 AM](https://user-images.githubusercontent.com/73479/96010322-ab874780-0e0f-11eb-8edc-fd4e045bd5c0.png)
+
+## Rocket duck
 
 ![Screen Shot 2020-10-14 at 9 57 44 AM](https://user-images.githubusercontent.com/73479/96008964-18014700-0e0e-11eb-91fc-ec67ef10818b.png)
 
-# Example CSV output from Download Scores
+## Example CSV output from Download Scores
 
 ```csv
 Student,ID,SIS User ID,SIS Login ID,Section,Obojobo: Avoiding Plagiarism Using MLA Style,Date Updated
